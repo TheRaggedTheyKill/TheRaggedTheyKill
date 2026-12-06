@@ -1,12 +1,12 @@
 <div align=center>
  
- <img src="https://github.com/user-attachments/assets/66c236b3-eb02-46e9-abe4-35db377fa9a1" width="50%" height="5"/>
+ <img src="https://github.com/user-attachments/assets/66c236b3-eb02-46e9-abe4-35db377fa9a1" width="80%" height="5"/>
 
  
  ![CREATIONS](https://komarev.com/ghpvc/?username=ElijahNiccky&label=P𝘖𝘵αԵ᥆𝙚𝙨%20&color=B08D70&&style=flat)
 
 
-<img src="https://github.com/user-attachments/assets/390f7f2e-fd8a-4e2a-923e-395b8c76fdc5" width="57%"/>
+<img src="https://github.com/user-attachments/assets/390f7f2e-fd8a-4e2a-923e-395b8c76fdc5" width="70%"/>
 
 </div>
 
@@ -16,13 +16,13 @@
    </div>
  
  <div align="center">
- <img src="https://github.com/user-attachments/assets/66c236b3-eb02-46e9-abe4-35db377fa9a1" width="50%" height="5"/>
+ <img src="https://github.com/user-attachments/assets/66c236b3-eb02-46e9-abe4-35db377fa9a1" width="80%" height="5"/>
 <p>
- <img src="https://github.com/user-attachments/assets/6d92822f-3b34-4ffc-8021-794a800e5d16" width="48%"/> 
+ <img src="https://github.com/user-attachments/assets/6d92822f-3b34-4ffc-8021-794a800e5d16" width="70%"/> 
 
  
 
 
  <div align=center>
- <img src="https://github.com/user-attachments/assets/66c236b3-eb02-46e9-abe4-35db377fa9a1" width="50%" height="5"/>
+ <img src="https://github.com/user-attachments/assets/66c236b3-eb02-46e9-abe4-35db377fa9a1" width="80%" height="5"/>
  </div>
